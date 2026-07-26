@@ -117,22 +117,54 @@ const phaseMenus={
   1:{
     cafes:["3 ovos mexidos + pão integral + café","2 ovos + iogurte + aveia + canela","Vitamina: banana + aveia + leite desnatado","3 ovos cozidos + queijo branco + café","3 ovos mexidos com tomate e couve","Panqueca fit: ovo + aveia + banana + café","2 ovos + pão integral + queijo + café"],
     almocos:[{p:"Frango grelhado 180g",c:"Batata-doce 2 col."},{p:"Atum em água 200g",c:"Arroz integral 2 col."},{p:"Carne moída patinho 180g",c:"Mandioca cozida 2 col."},{p:"Lombo suíno grelhado 180g",c:"Arroz integral + feijão"},{p:"Frango assado 180g (sem pele)",c:"Batata-doce 2 col."},{p:"Tilápia grelhada 160g",c:"Arroz integral 2 col."},{p:"Frango desfiado — livre",c:"Sua escolha"}],
-    jantares:["Omelete 3 ovos + espinafre + tomate","Frango desfiado 150g + legumes no vapor","Omelete 3 ovos + queijo branco","Peixe grelhado 150g + abobrinha refogada","Sopa de lentilha + cenoura (sem carbo)","Omelete 3 ovos + queijo + salada","Sopa leve de legumes + frango — reset"],
+    jantares:[
+      "Omelete 3 ovos + espinafre refogado (1 xícara/90g) + tomate (1 médio fatiado)",
+      "Frango desfiado 150g + abobrinha no vapor (1 un. média/150g) + cenoura ralada (½ un./50g)",
+      "Omelete 3 ovos + queijo branco magro (2 fatias/40g) + pepino (½ un. fatiado)",
+      "Tilápia grelhada 150g + brócolis no vapor (4 col. sopa/120g) + limão",
+      "Sopa de legumes: frango 100g + abobrinha (1 un.) + cenoura (½ un.) + chuchu (½ un.) + caldo",
+      "Omelete 3 ovos + queijo branco (2 fatias) + salada: alface (4 folhas) + rúcula + tomate (1 médio)",
+      "Sopa reset: frango desfiado 100g + abobrinha (1 un.) + cenoura (½ un.) + caldo de legumes",
+    ],
   },
   2:{
     cafes:["3 ovos + iogurte grego + frutas vermelhas","Omelete 2 ovos + cottage + tomate cereja","Vitamina: iogurte + banana + aveia + cacau em pó","3 ovos cozidos + queijo minas + café","2 ovos mexidos + peru fatiado + café","Panqueca aveia + banana + ovo + canela","2 ovos + pão integral + cottage + café"],
     almocos:[{p:"Frango grelhado c/ limão e ervas 180g",c:"Quinoa 3 col."},{p:"Camarão grelhado c/ alho 200g",c:"Arroz integral 2 col."},{p:"Lombo suíno grelhado 180g",c:"Lentilha + batata-doce 2 col."},{p:"Salmão assado 160g",c:"Batata-doce 2 col."},{p:"Frango ao maracujá 180g",c:"Arroz integral 2 col."},{p:"Tilápia c/ ervas 160g",c:"Quinoa 2 col."},{p:"Sua proteína favorita — livre",c:"Sua escolha"}],
-    jantares:["Salmão 150g + salada completa","Omelete 3 ovos + cogumelos + espinafre","Camarão 150g refogado + legumes","Peru grelhado 150g + brócolis","Sopa proteica: frango + legumes + gengibre","Omelete 3 ovos + queijo + tomate","Sopa de legumes + camarão — reset"],
+    jantares:[
+      "Salmão 150g grelhado + salada: alface (4 folhas) + rúcula + tomate (1 médio) + pepino (½ un.)",
+      "Omelete 3 ovos + cogumelos (4 col. sopa/80g) + espinafre refogado (1 xícara/90g)",
+      "Camarão 150g refogado no alho + abobrinha (1 un./150g) + vagem (½ xícara cozida/80g)",
+      "Peru grelhado 150g + brócolis no vapor (4 col. sopa/120g) + cenoura ralada (½ un./50g)",
+      "Sopa proteica: frango 100g + abobrinha (1 un.) + cenoura (½ un.) + gengibre raspado",
+      "Omelete 3 ovos + queijo minas (2 fatias/40g) + tomate (1 médio) + pepino (½ un.)",
+      "Sopa reset: camarão 100g + abobrinha (1 un.) + chuchu (1 un.) + cenoura (½ un.)",
+    ],
   },
   3:{
     cafes:["Smoothie bowl: iogurte + granola fit + fruta","Tapioca proteica 30g + 3 ovos mexidos","3 ovos + abacate ¼ + torrada integral + café","Cottage 200g + frutas + aveia + canela","3 ovos mexidos + espinafre + cogumelos","Mingau proteico: ovo + leite + banana + canela","2 ovos + pão integral + queijo + café"],
     almocos:[{p:"Cação grelhado 180g",c:"Grão-de-bico 1 concha"},{p:"Frango c/ curry 180g",c:"Arroz integral + quinoa"},{p:"Carne magra na panela 180g",c:"Batata-baroa 2 col."},{p:"Bacalhau desfiado 160g",c:"Batata-doce 2 col."},{p:"Frango recheado c/ ricota 180g",c:"Mandioca cozida 2 col."},{p:"Atum fresco grelhado 180g",c:"Arroz integral 2 col."},{p:"Refeição livre — 1× semana",c:"Com presença e consciência"}],
-    jantares:["Cação 150g + legumes grelhados","Omelete 3 ovos + ricota + ervas","Frango c/ cúrcuma 150g + brócolis","Sopa de grão-de-bico + legumes","Peixe cozido 150g + couve refogada","Omelete 3 ovos + queijo + tomate","Sopa detox: abobrinha + frango + cúrcuma"],
+    jantares:[
+      "Cação 150g grelhado + abobrinha (1 un./150g) + chuchu (1 un./130g) no vapor",
+      "Omelete 3 ovos + ricota (2 col. sopa/50g) + espinafre (1 xícara/90g) + ervas frescas",
+      "Frango c/ cúrcuma 150g + brócolis (4 col. sopa/120g) + couve-flor (4 col. sopa/100g) no vapor",
+      "Sopa de legumes: cenoura (½ un.) + abobrinha (1 un.) + chuchu (½ un.) + cebola + alho + sal",
+      "Peixe cozido 150g + couve refogada no azeite (4 folhas grandes) + limão",
+      "Omelete 3 ovos + queijo branco (2 fatias/40g) + tomate (1 médio) + alface (4 folhas)",
+      "Sopa detox: frango 100g desfiado + abobrinha (1 un.) + cúrcuma (½ col. chá) + cebola + alho",
+    ],
   },
   4:{
     cafes:["3 claras + 1 gema mexida + café preto","Iogurte grego proteico + frutas vermelhas + canela","Vitamina: leite desnatado + aveia + banana (½)","3 ovos cozidos + café preto (sem leite)","2 claras + 1 ovo mexido + legumes","Panqueca proteica: 2 claras + aveia + banana","3 ovos + café com leite desnatado"],
     almocos:[{p:"Peito de frango 200g (grelhado seco)",c:"Arroz integral ½ xíc."},{p:"Peixe branco 200g (cação/tilápia)",c:"Batata-doce 1 col."},{p:"Frango moído 180g + brócolis",c:"Quinoa 2 col."},{p:"Atum 200g (no limão e ervas)",c:"Mandioca 1 col."},{p:"Peru cozido 180g",c:"Batata-doce 1 col."},{p:"Tilápia 200g c/ ervas e limão",c:"Arroz integral ½ xíc."},{p:"Proteína lean à sua escolha",c:"Porção mínima — reta final"}],
-    jantares:["Frango grelhado seco 150g + salada grande","4 claras mexidas + espinafre","Peixe branco 150g + legumes no vapor","Sopa lean: frango + abobrinha","Omelete 2 claras + 1 ovo + tomate","Camarão grelhado 150g + brócolis","Caldo de legumes + frango — reset final"],
+    jantares:[
+      "Frango grelhado seco 150g + salada: alface (4 folhas) + rúcula + tomate (1 médio) + pepino (½ un.) + limão",
+      "4 claras mexidas + espinafre refogado (1 xícara/90g) + tomate cereja (6 unidades)",
+      "Peixe branco 150g + brócolis no vapor (4 col. sopa/120g) + abobrinha (1 un./150g)",
+      "Sopa lean: frango 100g desfiado + abobrinha (1 un.) + chuchu (1 un.) + caldo de legumes",
+      "Omelete 2 claras + 1 ovo + tomate (1 médio) + vagem cozida (½ xícara/80g)",
+      "Camarão grelhado 150g + brócolis no vapor (4 col. sopa/120g) + limão + fio de azeite",
+      "Caldo reset: frango 100g desfiado + abobrinha (1 un.) + cenoura (½ un.) — última semana, foco total",
+    ],
   },
 };
 
@@ -147,14 +179,22 @@ const days=[
 ];
 
 const lanchesM=[
-  ["1 maçã","3 castanhas-do-pará"],["1 laranja","1 ovo cozido"],
-  ["1 pera","Iogurte natural s/ açúcar"],["1 fatia mamão","Amendoim torrado s/ sal 1 col."],
-  ["1 banana pequena","3 castanhas"],["1 fruta à escolha","1 ovo cozido"],["1 fruta + 3 castanhas"],
+  ["1 maçã média (150g)","3 castanhas-do-pará (máx. 3 unidades)"],
+  ["1 laranja média (180g)","1 ovo cozido"],
+  ["1 pera média (150g)","1 iogurte natural s/ açúcar (1 pote 170g)"],
+  ["2 fatias mamão formosa (150g)","1 col. sopa amendoim torrado s/ sal"],
+  ["1 banana pequena (80g)","3 castanhas-do-pará (máx. 3 unidades)"],
+  ["1 fruta à escolha (150g)","1 ovo cozido"],
+  ["1 fruta à escolha (150g)","3 castanhas-do-pará (máx. 3 unidades)"],
 ];
 const lanchesT=[
-  ["Iogurte natural + canela"],["Pão integral + pasta de amendoim 1 col."],
-  ["Vitamina: leite desnatado + banana + aveia"],["Iogurte + aveia + canela"],
-  ["Amendoim s/ sal 1 col. + 1 fruta"],["Iogurte grego + canela"],["Iogurte natural + canela"],
+  ["1 iogurte natural (pote 170g) + ½ col. chá canela em pó"],
+  ["1 fatia pão integral + 1 col. chá pasta de amendoim s/ açúcar"],
+  ["Vitamina: 200ml leite desnatado + ½ banana + 2 col. sopa aveia em flocos"],
+  ["1 iogurte natural (pote 170g) + 2 col. sopa aveia + ½ col. chá canela"],
+  ["1 col. sopa amendoim torrado s/ sal + 1 fruta pequena (150g)"],
+  ["1 iogurte grego proteico (pote 100g) + ½ col. chá canela em pó"],
+  ["1 iogurte natural (pote 170g) + ½ col. chá canela em pó"],
 ];
 
 function getMeals(phase, dayId){
@@ -170,7 +210,7 @@ function getMeals(phase, dayId){
   m.push({id:"lm",time:"10h30",label:"Lanche manhã",icon:"apple",kcal:110,items:lanchesM[i],warn:[]});
   m.push({id:"al",time:"13h00",label:isRest?"Almoço livre ✓":"Almoço",icon:"utensils",kcal:isRest?500:460,items:isRest?["1× por semana — aproveite com presença","Sem repetir o prato · Sem sobremesa"]:[al.p,al.c,"½ prato salada verde · azeite + limão"],warn:[]});
   m.push({id:"lt",time:"16h00",label:"Lanche tarde",icon:"nut",kcal:115,items:lanchesT[i],warn:[]});
-  m.push({id:"jt",time:"19h00",label:isRest?"Jantar de reset":"Jantar — sem carbo",icon:"moon",kcal:isRest?220:255,items:[pm.jantares[i],"Salada verde à vontade"],warn:isRest?["SEM carbo — reset semanal"]:["SEM pão · SEM arroz · SEM tapioca"]});
+  m.push({id:"jt",time:"19h00",label:isRest?"Jantar de reset":"Jantar — sem carbo",icon:"moon",kcal:isRest?220:255,items:[pm.jantares[i],"Salada verde: alface (4 folhas) + rúcula ou agrião (1 punhado) + limão + 1 fio azeite"],warn:isRest?["SEM carbo — reset semanal"]:["SEM pão · SEM arroz · SEM tapioca"]});
   return m;
 }
 
@@ -188,49 +228,95 @@ const trainingDays=[
 /* ── SHOPPING DATA ────────────────────────────────────────────────────── */
 const shopping=[
   {cat:"Proteínas",color:C.primary,items:[
-    {name:"Ovos (bandeja 30un)",qty:"1 bandeja",price:"22"},{name:"Frango peito/sobrecoxa s/ pele",qty:"1,2 kg",price:"22"},
-    {name:"Carne moída patinho",qty:"500 g",price:"18"},{name:"Atum em água (lata)",qty:"4 latas",price:"20"},
-    {name:"Lombo suíno (filé)",qty:"400 g",price:"18"},{name:"Iogurte natural integral s/ açúcar",qty:"4 potes",price:"24"},
-    {name:"Queijo branco magro",qty:"250 g",price:"12"},{name:"Tilápia ou merluza congelada",qty:"500 g",price:"16"},
+    {name:"Ovos",detail:"bandeja com 30 unidades",unitLabel:"bandeja",unitPrice:"22",qtdBuy:"1"},
+    {name:"Frango peito ou sobrecoxa s/ pele",detail:"preço por kg",unitLabel:"kg",unitPrice:"18",qtdBuy:"1.2"},
+    {name:"Lombo suíno filé",detail:"preço por kg",unitLabel:"kg",unitPrice:"22",qtdBuy:"0.4"},
+    {name:"Carne moída patinho",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"18",qtdBuy:"1"},
+    {name:"Atum em água",detail:"preço por lata",unitLabel:"lata",unitPrice:"5",qtdBuy:"4"},
+    {name:"Iogurte natural integral s/ açúcar",detail:"preço por pote 170g",unitLabel:"pote",unitPrice:"6",qtdBuy:"4"},
+    {name:"Queijo branco magro",detail:"pacote 250g",unitLabel:"pct 250g",unitPrice:"12",qtdBuy:"1"},
+    {name:"Tilápia ou merluza congelada",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"16",qtdBuy:"1"},
   ]},
   {cat:"Legumes e verduras",color:"#2E7D32",items:[
-    {name:"Espinafre",qty:"1 maço",price:"5"},{name:"Couve",qty:"1 maço",price:"4"},
-    {name:"Alface",qty:"1 pé",price:"4"},{name:"Rúcula",qty:"1 maço",price:"4"},
-    {name:"Tomate",qty:"1 kg",price:"8"},{name:"Pepino",qty:"3 un.",price:"5"},
-    {name:"Cenoura",qty:"1 kg",price:"6"},{name:"Abobrinha",qty:"3 un.",price:"7"},
-    {name:"Chuchu",qty:"4 un.",price:"5"},{name:"Brócolis",qty:"1 cabeça",price:"7"},
-    {name:"Cebola",qty:"1 kg",price:"6"},{name:"Alho",qty:"1 cabeça",price:"3"},
+    {name:"Espinafre",detail:"preço por maço",unitLabel:"maço",unitPrice:"5",qtdBuy:"1"},
+    {name:"Couve",detail:"preço por maço",unitLabel:"maço",unitPrice:"4",qtdBuy:"1"},
+    {name:"Alface",detail:"preço por pé",unitLabel:"pé",unitPrice:"4",qtdBuy:"1"},
+    {name:"Rúcula",detail:"preço por maço",unitLabel:"maço",unitPrice:"4",qtdBuy:"1"},
+    {name:"Tomate",detail:"preço por kg",unitLabel:"kg",unitPrice:"8",qtdBuy:"1"},
+    {name:"Pepino",detail:"preço por unidade",unitLabel:"un.",unitPrice:"2",qtdBuy:"3"},
+    {name:"Cenoura",detail:"preço por kg",unitLabel:"kg",unitPrice:"6",qtdBuy:"1"},
+    {name:"Abobrinha",detail:"preço por unidade",unitLabel:"un.",unitPrice:"2",qtdBuy:"4"},
+    {name:"Chuchu",detail:"preço por unidade",unitLabel:"un.",unitPrice:"2",qtdBuy:"4"},
+    {name:"Brócolis",detail:"preço por cabeça",unitLabel:"cabeça",unitPrice:"7",qtdBuy:"1"},
+    {name:"Cebola",detail:"preço por kg",unitLabel:"kg",unitPrice:"6",qtdBuy:"1"},
+    {name:"Alho",detail:"preço por cabeça",unitLabel:"cabeça",unitPrice:"3",qtdBuy:"1"},
+    {name:"Vagem",detail:"preço por 200g",unitLabel:"200g",unitPrice:"4",qtdBuy:"1"},
   ]},
   {cat:"Frutas",color:C.gold,items:[
-    {name:"Banana (cacho pequeno)",qty:"1 cacho",price:"8"},{name:"Maçã",qty:"1 kg ≈6un.",price:"12"},
-    {name:"Laranja",qty:"1 kg",price:"6"},{name:"Pera",qty:"4 un.",price:"10"},{name:"Mamão (pequeno)",qty:"1 un.",price:"7"},
+    {name:"Banana",detail:"preço por cacho pequeno",unitLabel:"cacho",unitPrice:"8",qtdBuy:"1"},
+    {name:"Maçã",detail:"preço por kg (≈6 unidades)",unitLabel:"kg",unitPrice:"12",qtdBuy:"1"},
+    {name:"Laranja",detail:"preço por kg",unitLabel:"kg",unitPrice:"6",qtdBuy:"1"},
+    {name:"Pera",detail:"preço por unidade",unitLabel:"un.",unitPrice:"3",qtdBuy:"4"},
+    {name:"Mamão formosa (pequeno)",detail:"preço por unidade",unitLabel:"un.",unitPrice:"7",qtdBuy:"1"},
   ]},
   {cat:"Carboidratos — só almoço",color:C.purple,items:[
-    {name:"Arroz integral",qty:"1 kg",price:"8"},{name:"Feijão carioca",qty:"500 g",price:"6"},
-    {name:"Lentilha",qty:"500 g",price:"7"},{name:"Batata-doce",qty:"1 kg",price:"8"},
-    {name:"Mandioca congelada",qty:"500 g",price:"7"},{name:"Pão 100% integral",qty:"1 pacote",price:"10"},
-    {name:"Aveia em flocos finos",qty:"500 g",price:"8"},
+    {name:"Arroz integral",detail:"preço por kg",unitLabel:"kg",unitPrice:"8",qtdBuy:"1"},
+    {name:"Feijão carioca",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"6",qtdBuy:"1"},
+    {name:"Lentilha",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"7",qtdBuy:"1"},
+    {name:"Batata-doce",detail:"preço por kg",unitLabel:"kg",unitPrice:"8",qtdBuy:"1"},
+    {name:"Mandioca congelada",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"7",qtdBuy:"1"},
+    {name:"Pão 100% integral",detail:"preço por pacote",unitLabel:"pacote",unitPrice:"10",qtdBuy:"1"},
+    {name:"Aveia em flocos finos",detail:"pacote 500g",unitLabel:"pct 500g",unitPrice:"8",qtdBuy:"1"},
   ]},
   {cat:"Básicos e temperos",color:C.blue,items:[
-    {name:"Azeite extra virgem",qty:"250 ml",price:"18"},{name:"Canela em pó",qty:"1 vidro",price:"6"},
-    {name:"Pasta de amendoim s/ açúcar",qty:"450 g",price:"18"},{name:"Amendoim torrado s/ sal",qty:"200 g",price:"7"},
-    {name:"Castanha-do-pará",qty:"100 g",price:"10"},{name:"Leite desnatado",qty:"1 L",price:"5"},
-    {name:"Café em pó",qty:"250 g",price:"12"},
-    {name:"Mel puro (1 col. chá/dia só manhã)",qty:"1 pote pequeno",price:"12"},
-    {name:"Granola sem açúcar",qty:"300 g",price:"14"},
-    {name:"Barra de proteína (>15g prot, <5g açúcar)",qty:"2 un. (emergência)",price:"20"},
+    {name:"Azeite extra virgem",detail:"frasco 250ml",unitLabel:"frasco",unitPrice:"18",qtdBuy:"1"},
+    {name:"Canela em pó",detail:"preço por vidro",unitLabel:"vidro",unitPrice:"6",qtdBuy:"1"},
+    {name:"Pasta de amendoim s/ açúcar",detail:"pote 450g",unitLabel:"pote",unitPrice:"18",qtdBuy:"1"},
+    {name:"Amendoim torrado s/ sal",detail:"pacote 200g",unitLabel:"pct 200g",unitPrice:"7",qtdBuy:"1"},
+    {name:"Castanha-do-pará",detail:"100g — máx. 3 un./dia",unitLabel:"100g",unitPrice:"10",qtdBuy:"1"},
+    {name:"Leite desnatado",detail:"preço por litro",unitLabel:"litro",unitPrice:"5",qtdBuy:"1"},
+    {name:"Café em pó",detail:"pacote 250g",unitLabel:"pct 250g",unitPrice:"12",qtdBuy:"1"},
+    {name:"Mel puro (1 col. chá/dia — só manhã)",detail:"pote pequeno",unitLabel:"pote",unitPrice:"12",qtdBuy:"1"},
+    {name:"Granola s/ açúcar (máx. 3 col. sopa/dia)",detail:"pacote 300g",unitLabel:"pct 300g",unitPrice:"14",qtdBuy:"1"},
+    {name:"Barra de proteína >15g prot / <5g açúcar",detail:"preço por unidade — emergência",unitLabel:"un.",unitPrice:"10",qtdBuy:"2"},
+    {name:"Eritritol (adoçante natural)",detail:"pacote 300g",unitLabel:"pct 300g",unitPrice:"18",qtdBuy:"1"},
   ]},
   {cat:"💧 Hidratação saborizada",color:"#0284C7",items:[
-    {name:"Limão siciliano (água saborizada)",qty:"4 un.",price:"6"},
-    {name:"Hortelã fresca",qty:"1 maço",price:"4"},
-    {name:"Gengibre fresco",qty:"1 pedaço 100g",price:"5"},
-    {name:"Chá de hibisco (saquinhos)",qty:"1 caixa",price:"8"},
-    {name:"Chá verde (saquinhos)",qty:"1 caixa",price:"7"},
+    {name:"Limão siciliano",detail:"preço por unidade",unitLabel:"un.",unitPrice:"2",qtdBuy:"6"},
+    {name:"Hortelã fresca",detail:"preço por maço",unitLabel:"maço",unitPrice:"4",qtdBuy:"1"},
+    {name:"Gengibre fresco",detail:"pedaço 100g",unitLabel:"100g",unitPrice:"5",qtdBuy:"1"},
+    {name:"Chá de hibisco",detail:"preço por caixa (saquinhos)",unitLabel:"caixa",unitPrice:"8",qtdBuy:"1"},
+    {name:"Chá verde",detail:"preço por caixa (saquinhos)",unitLabel:"caixa",unitPrice:"7",qtdBuy:"1"},
   ]},
 ];
 
-function initPrices(){const o={};shopping.forEach((c,ci)=>c.items.forEach((it,ii)=>{o[`${ci}-${ii}`]=it.price;}));return o;}
-function initQtds(){const o={};shopping.forEach((c,ci)=>c.items.forEach((it,ii)=>{o[`${ci}-${ii}`]=it.qty;}));return o;}
+function initPrices(){const o={};shopping.forEach((c,ci)=>c.items.forEach((it,ii)=>{o[`${ci}-${ii}`]=it.unitPrice;}));return o;}
+function initQtds(){const o={};shopping.forEach((c,ci)=>c.items.forEach((it,ii)=>{o[`${ci}-${ii}`]=it.qtdBuy;}));return o;}
+
+const drinkSchedule={
+  treino:[
+    {time:"5h30", v:"1 copo de água (300ml)", n:"ao acordar, em jejum — antes de qualquer coisa"},
+    {time:"6h45", v:"1 copo de água (300ml)", n:"antes do pré-treino"},
+    {time:"7h–8h", v:"750ml de água", n:"durante o treino — leve a garrafa sempre"},
+    {time:"9h",   v:"Chá verde gelado (300ml)", n:"sem açúcar — acelera metabolismo"},
+    {time:"10h",  v:"Água com limão + hortelã (300ml)", n:"0 cal — prepara para o lanche"},
+    {time:"12h30",v:"1 copo de água (300ml)", n:"15 min antes do almoço"},
+    {time:"15h",  v:"Água com gengibre + limão (300ml)", n:"anti-inflamatório — tarde"},
+    {time:"17h",  v:"Chá de hibisco gelado (300ml)", n:"antioxidante — antes do jantar"},
+    {time:"18h30",v:"1 copo de água (300ml)", n:"15 min antes do jantar"},
+    {time:"20h",  v:"Chá de hibisco ou chá verde (300ml)", n:"noite — sem cafeína se tiver dificuldade pra dormir"},
+  ],
+  descanso:[
+    {time:"6h",   v:"1 copo de água (300ml)", n:"ao acordar, em jejum — antes de qualquer coisa"},
+    {time:"8h",   v:"1 copo de água (300ml)", n:"junto com o café da manhã"},
+    {time:"10h",  v:"Chá verde gelado (300ml)", n:"sem açúcar"},
+    {time:"12h",  v:"1 copo de água (300ml)", n:"15 min antes do almoço livre"},
+    {time:"14h",  v:"Água com limão + hortelã (300ml)", n:"tarde — 0 cal"},
+    {time:"16h",  v:"Chá de gengibre + limão (300ml)", n:"anti-inflamatório"},
+    {time:"18h30",v:"1 copo de água (300ml)", n:"antes do jantar de reset"},
+    {time:"20h",  v:"Chá de hibisco gelado (300ml)", n:"antioxidante — relaxa para dormir"},
+  ],
+};
 
 /* ── PROGRESS BAR ─────────────────────────────────────────────────────── */
 function TopBar(){
@@ -257,6 +343,33 @@ function TopBar(){
         <span style={{fontSize:8,color:C.faint,fontFamily:F}}>26 jul 2026 · Meta −20 kg</span>
         <span style={{fontSize:8,color:C.faint,fontFamily:F}}>31 dez 2026</span>
       </div>
+    </div>
+  );
+}
+
+function DrinksCard({training}){
+  const schedule = training==="descanso" ? drinkSchedule.descanso : drinkSchedule.treino;
+  const totalMl = schedule.reduce((s,d)=>{
+    const m=d.v.match(/(\d+)ml/); return s+(m?parseInt(m[1]):0);
+  },0);
+  return(
+    <div style={{background:C.surface,border:`1px solid #BAE6FD`,borderLeft:`3px solid #0284C7`,borderRadius:12,padding:14,boxShadow:"0 1px 3px rgba(0,0,0,0.04)"}}>
+      <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
+        <div style={{display:"flex",alignItems:"center",gap:6}}>
+          <Ic.Droplet s={14} c="#0284C7"/>
+          <span style={{fontSize:11,fontWeight:800,color:"#0284C7",fontFamily:F}}>Hidratação do dia</span>
+        </div>
+        <span style={{fontSize:10,fontWeight:700,color:"#0284C7",fontFamily:F}}>Meta: {totalMl}ml+</span>
+      </div>
+      {schedule.map((d,i)=>(
+        <div key={i} style={{display:"flex",gap:10,padding:"5px 0",borderBottom:i<schedule.length-1?`1px solid ${C.border}`:"none",alignItems:"flex-start"}}>
+          <span style={{fontSize:10,fontWeight:700,color:"#0284C7",fontFamily:F,minWidth:42,flexShrink:0}}>{d.time}</span>
+          <div>
+            <div style={{fontSize:11,fontWeight:600,color:C.text,fontFamily:F}}>{d.v}</div>
+            {d.n&&<div style={{fontSize:10,color:C.faint,fontFamily:F,marginTop:1}}>{d.n}</div>}
+          </div>
+        </div>
+      ))}
     </div>
   );
 }
@@ -538,6 +651,11 @@ function TabCardapio({checked,setChecked}){
           </div>
         </div>
       </div>
+
+      {/* Bebidas do dia */}
+      <div style={{padding:"0 14px 16px"}}>
+        <DrinksCard training={d.training}/>
+      </div>
     </div>
   );
 }
@@ -618,17 +736,23 @@ function TabTreino(){
 /* ── TAB COMPRAS ──────────────────────────────────────────────────────── */
 function TabCompras({cartChecked,setCartChecked}){
   const [prices,setPrices]=useState(initPrices);
-  const [qtds,setQtds]=useState(initQtds);
+  const [qtds,  setQtds]  =useState(initQtds);
   const [editKey,setEditKey]=useState(null);
   const [history,setHistory]=useState([]);
   const [weekName,setWeekName]=useState("");
   const [editWN,setEditWN]=useState(false);
 
+  // Calcula total de um item: unitPrice × qtdBuy
+  function itemTotal(ci,ii){
+    const p=parseFloat((prices[`${ci}-${ii}`]||"0").replace(",","."));
+    const q=parseFloat((qtds[`${ci}-${ii}`]||"0").replace(",","."));
+    return isNaN(p*q)?0:p*q;
+  }
+  const totalReal=shopping.reduce((s,_,ci)=>s+shopping[ci].items.reduce((ss,__,ii)=>ss+itemTotal(ci,ii),0),0);
+  const doneReal =shopping.reduce((s,_,ci)=>s+shopping[ci].items.reduce((ss,__,ii)=>cartChecked[`${ci}-${ii}`]?ss+itemTotal(ci,ii):ss,0),0);
   const totalItems=shopping.reduce((s,c)=>s+c.items.length,0);
-  const doneCount=shopping.reduce((s,c,ci)=>s+c.items.filter((_,ii)=>cartChecked[`${ci}-${ii}`]).length,0);
-  const totalReal=shopping.reduce((s,cat,ci)=>s+cat.items.reduce((ss,_,ii)=>{const v=parseFloat((prices[`${ci}-${ii}`]||"0").replace(",","."));return ss+(isNaN(v)?0:v);},0),0);
-  const doneReal=shopping.reduce((s,cat,ci)=>s+cat.items.reduce((ss,_,ii)=>{if(!cartChecked[`${ci}-${ii}`])return ss;const v=parseFloat((prices[`${ci}-${ii}`]||"0").replace(",","."));return ss+(isNaN(v)?0:v);},0),0);
-  const catTotals=shopping.map((cat,ci)=>({...cat,total:cat.items.reduce((s,_,ii)=>{const v=parseFloat((prices[`${ci}-${ii}`]||"0").replace(",","."));return s+(isNaN(v)?0:v);},0)}));
+  const doneCount =shopping.reduce((s,c,ci)=>s+c.items.filter((_,ii)=>cartChecked[`${ci}-${ii}`]).length,0);
+  const catTotals =shopping.map((cat,ci)=>({...cat,total:cat.items.reduce((s,_,ii)=>s+itemTotal(ci,ii),0)}));
   const pct=totalItems>0?Math.round((doneCount/totalItems)*100):0;
 
   function closeWeek(){
@@ -637,7 +761,7 @@ function TabCompras({cartChecked,setCartChecked}){
     setCartChecked({});setPrices(initPrices());setQtds(initQtds());setWeekName("");setEditWN(false);
   }
 
-  const inp={background:"#F0FDF4",border:`1px solid #A7F3D0`,borderRadius:7,padding:"4px 8px",fontSize:12,color:C.text,fontWeight:700,fontFamily:F,outline:"none",width:"100%"};
+  const inp={background:"#F0FDF4",border:`1px solid #A7F3D0`,borderRadius:7,padding:"3px 6px",fontSize:12,color:C.text,fontWeight:700,fontFamily:F,outline:"none"};
 
   return(
     <div style={{padding:"14px 14px",paddingBottom:40}}>
@@ -649,8 +773,8 @@ function TabCompras({cartChecked,setCartChecked}){
             <div style={{fontSize:13,fontWeight:700,fontFamily:F,marginTop:3}}>{doneCount} de {totalItems} itens comprados</div>
           </div>
           <div style={{textAlign:"right"}}>
-            <div style={{fontSize:9,opacity:.7,fontFamily:F}}>total real</div>
-            <div style={{fontSize:28,fontWeight:900,fontFamily:F,lineHeight:1}}>R${totalReal.toFixed(2).replace(".",",")}</div>
+            <div style={{fontSize:9,opacity:.7,fontFamily:F}}>total calculado</div>
+            <div style={{fontSize:26,fontWeight:900,fontFamily:F,lineHeight:1}}>R${totalReal.toFixed(2).replace(".",",")}</div>
           </div>
         </div>
         <div style={{height:6,background:"rgba(255,255,255,0.25)",borderRadius:6,overflow:"hidden",marginBottom:5}}>
@@ -671,9 +795,9 @@ function TabCompras({cartChecked,setCartChecked}){
             <span style={{fontSize:12,fontWeight:700,color:cat.color,fontFamily:F}}>R${cat.total.toFixed(2).replace(".",",")}</span>
           </div>
         ))}
-        <div style={{display:"flex",justifyContent:"space-between",padding:"8px 0 0"}}>
+        <div style={{display:"flex",justifyContent:"space-between",padding:"8px 0 0",borderTop:`1px solid ${C.border}`,marginTop:4}}>
           <span style={{fontSize:12,fontWeight:800,color:C.text,fontFamily:F}}>Total</span>
-          <span style={{fontSize:13,fontWeight:900,color:C.primary,fontFamily:F}}>R${totalReal.toFixed(2).replace(".",",")}</span>
+          <span style={{fontSize:14,fontWeight:900,color:C.primary,fontFamily:F}}>R${totalReal.toFixed(2).replace(".",",")}</span>
         </div>
       </div>
 
@@ -681,7 +805,7 @@ function TabCompras({cartChecked,setCartChecked}){
       <div style={{background:C.blueLight,border:`1px solid ${C.blue}30`,borderRadius:14,padding:12,marginBottom:14,display:"flex",gap:10,alignItems:"center"}}>
         <div style={{flex:1}}>
           {editWN?(
-            <input autoFocus value={weekName} onChange={e=>setWeekName(e.target.value)} onBlur={()=>setEditWN(false)} placeholder="Nome da semana (ex: Semana 1 — ago)" style={{...inp,background:"#fff",border:`1px solid ${C.blue}`,fontSize:11}}/>
+            <input autoFocus value={weekName} onChange={e=>setWeekName(e.target.value)} onBlur={()=>setEditWN(false)} placeholder="Nome da semana (ex: Semana 1 — ago)" style={{...inp,background:"#fff",border:`1px solid ${C.blue}`,fontSize:11,padding:"5px 8px",width:"100%"}}/>
           ):(
             <div onClick={()=>setEditWN(true)} style={{cursor:"pointer"}}>
               <div style={{fontSize:11,fontWeight:700,color:C.blue,fontFamily:F}}>{weekName||"Clique para nomear esta semana"}</div>
@@ -694,7 +818,7 @@ function TabCompras({cartChecked,setCartChecked}){
         </button>
       </div>
 
-      {/* Lista editável */}
+      {/* Lista editável com preço unitário × qtd */}
       {shopping.map((cat,ci)=>(
         <div key={ci} style={{marginBottom:12}}>
           <div style={{fontSize:12,fontWeight:800,color:cat.color,fontFamily:F,marginBottom:6,display:"flex",alignItems:"center",gap:6}}>
@@ -707,32 +831,55 @@ function TabCompras({cartChecked,setCartChecked}){
               const isDone=cartChecked[key];
               const isEP=editKey===`p-${key}`;
               const isEQ=editKey===`q-${key}`;
+              const iTotal=itemTotal(ci,ii);
               return(
-                <div key={ii} style={{display:"flex",alignItems:"center",gap:8,padding:"10px 12px",borderBottom:ii<cat.items.length-1?`1px solid ${C.border}`:"none",background:isDone?"#F8FAF8":C.surface,transition:"background .15s"}}>
-                  <div onClick={()=>setCartChecked(p=>({...p,[key]:!p[key]}))} style={{width:20,height:20,borderRadius:6,flexShrink:0,border:isDone?`2px solid ${cat.color}`:`2px solid ${C.borderMed}`,background:isDone?cat.color:"transparent",display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}>
-                    {isDone&&<Ic.Check s={11} c="#fff"/>}
-                  </div>
-                  <div style={{flex:1,minWidth:0}}>
-                    <div style={{fontSize:12,color:isDone?C.faint:C.text,textDecoration:isDone?"line-through":"none",fontWeight:500,fontFamily:F,whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{item.name}</div>
-                    {isEQ?(
-                      <input autoFocus value={qtds[key]||""} onChange={e=>setQtds(p=>({...p,[key]:e.target.value}))} onBlur={()=>setEditKey(null)} style={{...inp,fontSize:10,marginTop:3,width:"120px"}}/>
-                    ):(
-                      <div onClick={()=>setEditKey(`q-${key}`)} style={{fontSize:10,color:C.blue,cursor:"pointer",fontFamily:F,marginTop:2,display:"flex",alignItems:"center",gap:3}}>
-                        <Ic.Edit s={9} c={C.blue}/>{qtds[key]||item.qty}
-                      </div>
-                    )}
-                  </div>
-                  {isEP?(
-                    <div style={{display:"flex",alignItems:"center",gap:3,flexShrink:0}}>
-                      <span style={{fontSize:11,color:C.muted,fontFamily:F}}>R$</span>
-                      <input autoFocus type="number" step="0.01" min="0" value={prices[key]||""} onChange={e=>setPrices(p=>({...p,[key]:e.target.value}))} onBlur={()=>setEditKey(null)} style={{...inp,width:64,textAlign:"right"}}/>
+                <div key={ii} style={{borderBottom:ii<cat.items.length-1?`1px solid ${C.border}`:"none",background:isDone?"#F8FAF8":C.surface,transition:"background .15s"}}>
+                  <div style={{display:"flex",alignItems:"center",gap:8,padding:"10px 12px"}}>
+                    {/* Checkbox */}
+                    <div onClick={()=>setCartChecked(p=>({...p,[key]:!p[key]}))} style={{width:20,height:20,borderRadius:6,flexShrink:0,border:isDone?`2px solid ${cat.color}`:`2px solid ${C.borderMed}`,background:isDone?cat.color:"transparent",display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}>
+                      {isDone&&<Ic.Check s={11} c="#fff"/>}
                     </div>
-                  ):(
-                    <div onClick={()=>setEditKey(`p-${key}`)} style={{flexShrink:0,textAlign:"right",cursor:"pointer",minWidth:60}}>
-                      <div style={{fontSize:13,fontWeight:800,color:isDone?C.faint:cat.color,fontFamily:F}}>R${(prices[key]||"0").replace(".",",")}</div>
-                      <div style={{fontSize:8,color:C.faint,fontFamily:F}}>editar</div>
+                    {/* Nome + detalhe */}
+                    <div style={{flex:1,minWidth:0}}>
+                      <div style={{fontSize:12,color:isDone?C.faint:C.text,textDecoration:isDone?"line-through":"none",fontWeight:600,fontFamily:F,whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{item.name}</div>
+                      <div style={{fontSize:10,color:C.faint,fontFamily:F}}>{item.detail}</div>
                     </div>
-                  )}
+                    {/* Total do item */}
+                    <div style={{textAlign:"right",flexShrink:0}}>
+                      <div style={{fontSize:13,fontWeight:900,color:isDone?C.faint:cat.color,fontFamily:F}}>R${iTotal.toFixed(2).replace(".",",")}</div>
+                      <div style={{fontSize:8,color:C.faint,fontFamily:F}}>total</div>
+                    </div>
+                  </div>
+                  {/* Linha editável: preço unitário e quantidade */}
+                  <div style={{display:"flex",gap:6,padding:"0 12px 10px 40px"}}>
+                    {/* Preço unitário */}
+                    <div style={{flex:1}}>
+                      <div style={{fontSize:9,color:C.faint,fontFamily:F,marginBottom:2}}>Preço/{item.unitLabel}</div>
+                      {isEP?(
+                        <div style={{display:"flex",alignItems:"center",gap:3}}>
+                          <span style={{fontSize:11,color:C.muted,fontFamily:F}}>R$</span>
+                          <input autoFocus type="number" step="0.01" min="0" value={prices[key]||""} onChange={e=>setPrices(p=>({...p,[key]:e.target.value}))} onBlur={()=>setEditKey(null)} style={{...inp,width:70,textAlign:"right"}}/>
+                        </div>
+                      ):(
+                        <div onClick={()=>setEditKey(`p-${key}`)} style={{display:"inline-flex",alignItems:"center",gap:4,background:C.mint,border:`1px solid ${C.borderMed}`,borderRadius:6,padding:"3px 8px",cursor:"pointer"}}>
+                          <span style={{fontSize:11,fontWeight:700,color:C.primary,fontFamily:F}}>R${(prices[key]||"0").replace(".",",")}</span>
+                          <Ic.Edit s={10} c={C.primary}/>
+                        </div>
+                      )}
+                    </div>
+                    {/* Quantidade */}
+                    <div style={{flex:1}}>
+                      <div style={{fontSize:9,color:C.faint,fontFamily:F,marginBottom:2}}>Qtd ({item.unitLabel})</div>
+                      {isEQ?(
+                        <input autoFocus type="number" step="0.1" min="0" value={qtds[key]||""} onChange={e=>setQtds(p=>({...p,[key]:e.target.value}))} onBlur={()=>setEditKey(null)} style={{...inp,width:70}}/>
+                      ):(
+                        <div onClick={()=>setEditKey(`q-${key}`)} style={{display:"inline-flex",alignItems:"center",gap:4,background:C.blueLight,border:`1px solid ${C.blue}30`,borderRadius:6,padding:"3px 8px",cursor:"pointer"}}>
+                          <span style={{fontSize:11,fontWeight:700,color:C.blue,fontFamily:F}}>{qtds[key]||item.qtdBuy} {item.unitLabel}</span>
+                          <Ic.Edit s={10} c={C.blue}/>
+                        </div>
+                      )}
+                    </div>
+                  </div>
                 </div>
               );
             })}
@@ -742,7 +889,7 @@ function TabCompras({cartChecked,setCartChecked}){
 
       {/* Histórico */}
       {history.length>0&&(
-        <div style={{background:C.surface,border:`1px solid ${C.border}`,borderRadius:14,padding:14,marginTop:4,marginBottom:12,boxShadow:"0 1px 4px rgba(0,0,0,0.04)"}}>
+        <div style={{background:C.surface,border:`1px solid ${C.border}`,borderRadius:14,padding:14,marginBottom:12,boxShadow:"0 1px 4px rgba(0,0,0,0.04)"}}>
           <div style={{fontSize:10,fontWeight:700,color:C.faint,fontFamily:F,letterSpacing:2,textTransform:"uppercase",marginBottom:10}}>Histórico de gastos</div>
           {history.map((h,i)=>(
             <div key={i} style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"7px 0",borderBottom:i<history.length-1?`1px solid ${C.border}`:"none"}}>
@@ -760,21 +907,14 @@ function TabCompras({cartChecked,setCartChecked}){
         </div>
       )}
 
-      {/* Hidratação */}
-      <div style={{background:"#EFF6FF",border:"1px solid #BFDBFE",borderRadius:14,padding:14,marginBottom:10}}>
-        <div style={{fontSize:11,fontWeight:800,color:"#1D4ED8",fontFamily:F,marginBottom:8}}>💧 Hidratação saborizada</div>
-        {["Água com limão + hortelã — gelada, 0 cal, meta 2L/dia","Chá de hibisco gelado — antioxidante e levemente frutal","Chá verde gelado (sem açúcar) — acelera metabolismo","Água com gengibre + limão — anti-inflamatório"].map((t,i)=>(
-          <div key={i} style={{fontSize:11,color:"#1E40AF",fontFamily:F,lineHeight:1.7,display:"flex",gap:6}}><span style={{color:"#93C5FD"}}>→</span><span>{t}</span></div>
-        ))}
-      </div>
-      {/* Doce */}
+      {/* Doce com consciência */}
       <div style={{background:"#FEF3C7",border:"1px solid #FDE68A",borderRadius:14,padding:14,marginBottom:10}}>
         <div style={{fontSize:11,fontWeight:800,color:C.gold,fontFamily:F,marginBottom:8}}>🍯 Doce com consciência</div>
         {[
           {t:"Mel: máx. 1 col. chá/dia · SOMENTE de manhã no café · nunca à noite",w:false},
           {t:"Eritritol: adoçante natural sem impacto glicêmico — pode usar à vontade",w:false},
-          {t:"Dor de cabeça por ausência de açúcar: passa em 7–10 dias de adaptação",w:false},
           {t:"Granola: máx. 3 col. sopa com iogurte · escolha sem açúcar adicionado",w:false},
+          {t:"Dor de cabeça por ausência de açúcar: passa em 7–10 dias de adaptação",w:false},
           {t:"Barra de proteína: só emergência (viagem, correria) — não substitui refeição",w:false},
           {t:"Barra de cereal: EVITAR — muito açúcar para quem tem resistência à insulina",w:true},
         ].map((r,i)=>(
